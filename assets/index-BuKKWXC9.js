@@ -1,0 +1,1 @@
+import{j as e,C as s}from"./index-B8vWo_r5.js";const t="_page_69kz5_2",n="_container_69kz5_11",a={page:t,container:n},o=()=>e.jsx("div",{className:a.page,children:e.jsx("div",{className:a.container,children:e.jsx(s,{})})});export{o as CategoriesPage,o as default};

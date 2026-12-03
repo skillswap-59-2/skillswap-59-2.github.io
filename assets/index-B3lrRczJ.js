@@ -1,0 +1,1 @@
+import{j as e}from"./index-B8vWo_r5.js";function t(){return e.jsxs(e.Fragment,{children:[e.jsx("h1",{children:"CreateSkillPage"}),e.jsx("p",{children:"Страница в разработке"})]})}export{t as default};
